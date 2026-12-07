@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="sr-Cyrl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Интерактивна лекција о векторском и мешовитом производу вектора у координатама">
+<title>Векторски производ и мешовити производ вектора</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#17243a;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}header{background:linear-gradient(120deg,#173c72,#2869b5);color:white;padding:28px 18px}.wrap{max-width:1050px;margin:auto;padding:0 15px}h1{font-size:clamp(1.4rem,4vw,2.15rem);line-height:1.2;margin:0 0 8px}header p{margin:0;color:#e8f1ff}nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px auto}.tab{background:white;color:#17243a;border:1px solid #d4deeb;border-radius:11px;padding:11px 15px;font-weight:700;cursor:pointer}.tab[aria-selected=true]{background:#2459a6;color:white}main{padding-bottom:40px}.panel{display:none}.panel.active{display:block}.card{background:white;border:1px solid #d9e2ef;border-radius:16px;padding:18px;margin-bottom:16px;box-shadow:0 4px 16px #19365a0a}h2{font-size:1.35rem;margin:0 0 10px}h3{margin:16px 0 7px;font-size:1.08rem}.formula{background:#eff5fd;border-left:4px solid #2459a6;border-radius:8px;padding:12px 14px;margin:12px 0;font-weight:650;overflow-wrap:anywhere}.diagram{width:100%;height:auto;display:block;background:#fbfdff;border:1px solid #d9e2ef;border-radius:12px;margin:12px 0}.task{background:white;border:1px solid #d9e2ef;border-radius:14px;padding:15px;margin:12px 0}.tag{display:inline-block;background:#eaf1fb;border-radius:30px;padding:3px 10px;font-size:.85rem;margin-bottom:7px}.answerrow{display:flex;gap:8px;flex-wrap:wrap}.answerrow input{flex:1;min-width:190px;padding:12px;border:1px solid #aab8cc;border-radius:10px;font-size:17px}button.action{background:#2459a6;color:white;border:0;border-radius:10px;padding:11px 15px;font-weight:700;cursor:pointer}button.secondary{background:#eaf0f8;color:#17243a}.hint{color:#5b6880;font-size:.93rem}.feedback{font-weight:700;margin-top:10px}.good{color:#147a45}.bad{color:#b42318}.solution{display:none;background:#f0f8f2;border-left:4px solid #16834a;border-radius:8px;padding:12px;margin-top:10px}.solution.show{display:block}footer{text-align:center;color:#64748b;padding:20px;font-size:.9rem}@media(max-width:600px){.wrap{padding:0 12px}.card{padding:14px}.tab{flex:1 1 42%;font-size:.92rem}.answerrow input{min-width:100%}.answerrow button{flex:1}}
+</style></head>
+<body><header><div class="wrap"><h1>Векторски производ вектора и мешовити производ вектора</h1><p>Интерактивни материјал — објашњења, вежбање и провера знања</p></div></header>
+<div class="wrap"><nav aria-label="Картице">
+<button class="tab" aria-selected="true" onclick="tab('intro',this)">Укратко</button>
+<button class="tab" aria-selected="false" onclick="tab('practice',this)">Вежбај — 10 задатака</button>
+<button class="tab" aria-selected="false" onclick="tab('test1',this)">Тест 1</button>
+<button class="tab" aria-selected="false" onclick="tab('test2',this)">Тест 2</button></nav>
+<main><section id="intro" class="panel active">
+<div class="card">
+<h2>1. Векторски производ вектора</h2>
+<p>Векторски производ вектора а и b означава се са а × b. Резултат је вектор нормалан на оба дата вектора.</p>
+<svg viewBox="0 0 620 300" class="diagram" role="img" aria-label="Приказ два вектора и нормалног вектора">
+<defs><marker id="ar1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="#2459a6"/></marker></defs>
+<path d="M90 245L500 245M90 245L90 30" stroke="#94a3b8" stroke-width="2"/>
+<path d="M90 245L370 90" stroke="#2459a6" stroke-width="5" marker-end="url(#ar1)"/>
+<path d="M90 245L410 245" stroke="#d97706" stroke-width="5" marker-end="url(#ar1)"/>
+<path d="M90 245L90 55" stroke="#16834a" stroke-width="5" marker-end="url(#ar1)"/>
+<path d="M160 245A70 70 0 0 0 151 211" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<g font-size="21" font-weight="bold"><text x="380" y="86" fill="#2459a6">а</text><text x="420" y="238" fill="#d97706">b</text><text x="103" y="58" fill="#16834a">а × b</text><text x="165" y="210" fill="#7c3aed">φ</text></g>
+<text x="105" y="275" font-size="14" fill="#475569">Векторски производ је нормалан на раван вектора а и b.</text>
+</svg>
+<div class="formula">|а × b| = |а| · |b| · sin φ</div>
+<p>φ је угао између вектора (0° ≤ φ ≤ 180°). Смер вектора а × b одређује се правилом десне руке. Ако су вектори паралелни или је један нулти, а × b = 0.</p>
+<h3>Формула преко координата</h3>
+<p>Нека су а = (xₐ, yₐ, zₐ) и b = (xᵦ, yᵦ, zᵦ). Тада:</p>
+<div class="formula">а × b = (yₐzᵦ − zₐyᵦ, zₐxᵦ − xₐzᵦ, xₐyᵦ − yₐxᵦ)</div>
+<p>Запис преко детерминанте:</p>
+<div class="formula">а × b = | i j k ; xₐ yₐ zₐ ; xᵦ yᵦ zᵦ |</div>
+<p>i, j и k су јединични вектори координатних оса.</p>
+</div>
+<div class="card">
+<h2>2. Мешовити производ вектора</h2>
+<p>Мешовити производ три вектора а, b и c је скалар, односно број. Означава се са [а,b,c].</p>
+<div class="formula">[а,b,c] = а · (b × c) = (а × b) · c</div>
+<p>За а = (xₐ,yₐ,zₐ), b = (xᵦ,yᵦ,zᵦ), c = (x꜀,y꜀,z꜀):</p>
+<div class="formula">[а,b,c] = xₐ(yᵦz꜀ − zᵦy꜀) − yₐ(xᵦz꜀ − zᵦx꜀) + zₐ(xᵦy꜀ − yᵦx꜀)</div>
+<div class="formula">[а,b,c] = | xₐ yₐ zₐ ; xᵦ yᵦ zᵦ ; x꜀ y꜀ z꜀ |</div>
+<svg viewBox="0 0 620 300" class="diagram" role="img" aria-label="Паралелепипед разапет са три вектора">
+<path d="M110 230L340 230L470 145L240 145Z M110 230L110 75L340 75L340 230 M340 230L470 145L470 -10L340 75 M110 75L240 -10L470 -10" fill="#dceaff" fill-opacity=".5" stroke="#2459a6" stroke-width="3"/>
+<path d="M110 230L340 230M110 230L110 75M110 230L240 145" stroke="#d97706" stroke-width="4"/>
+<g font-size="20" font-weight="bold" fill="#17243a"><text x="345" y="250">а</text><text x="88" y="68">b</text><text x="245" y="160">c</text></g>
+</svg>
+<div class="formula">Запремина паралелепипеда: V = |[а,b,c]|<br>Запремина тетраедра: Vₜ = |[а,b,c]| / 6</div>
+<p><b>Компланарност:</b> три вектора су компланарна ако и само ако је [а,b,c] = 0.</p>
+</div>
+<div class="card"><h2>3. Важна својства</h2>
+<ul><li>а × b = −(b × а) — антикомутативност.</li><li>а × а = 0.</li><li>а × b је нормалан на а и на b.</li><li>[а,b,c] = [b,c,а] = [c,а,b] — циклична измена.</li><li>Промена места два вектора мења знак мешовитог производа.</li><li>Површина паралелограма: P = |а × b|.</li><li>Површина троугла: P = |а × b| / 2.</li></ul></div>
+</section>
+<section id="practice" class="panel"><div class="card"><h2>Вежбај</h2><p>Унеси одговор и потврди га. Поступак се откључава након провере.</p></div></section>
+<section id="test1" class="panel"><div class="card"><h2>Тест 1</h2><p>За вектор унеси три координате у облику (x,y,z), а за мешовити производ један број.</p></div></section>
+<section id="test2" class="panel"><div class="card"><h2>Тест 2</h2><p>За вектор унеси три координате у облику (x,y,z), а за мешовити производ један број.</p></div></section>
+</main></div><footer>Провера се обавља у прегледачу. Звук се активира након што ученик притисне дугме за проверу.</footer>
+<script>
+const DATA = {"practice": [{"q": "а=(1,0,0), b=(0,1,0). Израчунај а×b.", "type": "v", "a": [0, 0, 1], "s": "а×b=(0·0−0·1, 0·0−1·0, 1·1−0·0)=(0,0,1).", "id": "p1"}, {"q": "а=(2,1,0), b=(1,3,0). Израчунај а×b.", "type": "v", "a": [0, 0, 5], "s": "а×b=(1·0−0·3, 0·1−2·0, 2·3−1·1)=(0,0,5).", "id": "p2"}, {"q": "а=(1,2,3), b=(0,1,0). Израчунај а×b.", "type": "v", "a": [-3, 0, 1], "s": "а×b=(2·0−3·1, 3·0−1·0, 1·1−2·0)=(−3,0,1).", "id": "p3"}, {"q": "а=(1,0,0), b=(0,2,0), c=(0,0,3). Израчунај [а,b,c].", "type": "n", "a": 6, "s": "b×c=(6,0,0), па је [а,b,c]=а·(b×c)=6.", "id": "p4"}, {"q": "а=(1,2,0), b=(0,1,0), c=(0,0,4). Израчунај [а,b,c].", "type": "n", "a": 4, "s": "b×c=(4,0,0), па је [а,b,c]=(1,2,0)·(4,0,0)=4.", "id": "p5"}, {"q": "а=(1,0,0), b=(0,1,0), c=(1,1,2). Израчунај [а,b,c].", "type": "n", "a": 2, "s": "b×c=(2,0,−1), па је [а,b,c]=(1,0,0)·(2,0,−1)=2.", "id": "p6"}, {"q": "а=(0,2,0), b=(0,0,3). Израчунај а×b.", "type": "v", "a": [6, 0, 0], "s": "а×b=(2·3−0·0, 0·0−0·3, 0·0−2·0)=(6,0,0).", "id": "p7"}, {"q": "а=(1,1,0), b=(1,0,1), c=(0,1,1). Израчунај [а,b,c].", "type": "n", "a": -2, "s": "b×c=(−1,−1,1), па је [а,b,c]=(1,1,0)·(−1,−1,1)=−2.", "id": "p8"}, {"q": "а=(2,−1,1), b=(1,1,0). Израчунај а×b.", "type": "v", "a": [-1, 1, 3], "s": "а×b=((−1)·0−1·1, 1·1−2·0, 2·1−(−1)·1)=(−1,1,3).", "id": "p9"}, {"q": "Ако је [а,b,c]=−12, одреди запремину паралелепипеда.", "type": "n", "a": 12, "s": "V=|[а,b,c]|=|−12|=12.", "id": "p10"}], "tests": [[{"q": "а=(1,2,0), b=(0,1,3). Израчунај а×b.", "type": "v", "a": [6, -3, 1], "s": "а×b=(2·3−0·1, 0·0−1·3, 1·1−2·0)=(6,−3,1).", "id": "t1_1"}, {"q": "а=(1,0,0), b=(0,1,0), c=(0,0,5). Израчунај [а,b,c].", "type": "n", "a": 5, "s": "b×c=(5,0,0), па је [а,b,c]=5.", "id": "t1_2"}, {"q": "а=(2,0,1), b=(1,1,0). Израчунај а×b.", "type": "v", "a": [-1, 1, 2], "s": "а×b=(0·0−1·1, 1·1−2·0, 2·1−0·1)=(−1,1,2).", "id": "t1_3"}, {"q": "Ако је [а,b,c]=0, унеси 0 ако су вектори компланарни, 1 ако нису.", "type": "n", "a": 0, "s": "Три вектора су компланарна ако и само ако је њихов мешовити производ једнак нули.", "id": "t1_4"}, {"q": "а=(1,1,1), b=(1,0,0), c=(0,2,0). Израчунај [а,b,c].", "type": "n", "a": 2, "s": "b×c=(0,0,2), па је [а,b,c]=(1,1,1)·(0,0,2)=2.", "id": "t1_5"}], [{"q": "а=(1,0,2), b=(0,3,1). Израчунај а×b.", "type": "v", "a": [-6, -1, 3], "s": "а×b=(0·1−2·3, 2·0−1·1, 1·3−0·0)=(−6,−1,3).", "id": "t2_1"}, {"q": "а=(2,0,0), b=(0,1,0), c=(0,0,3). Израчунај [а,b,c].", "type": "n", "a": 6, "s": "b×c=(3,0,0), па је [а,b,c]=(2,0,0)·(3,0,0)=6.", "id": "t2_2"}, {"q": "а=(1,2,1), b=(2,0,1). Израчунај а×b.", "type": "v", "a": [2, 1, -4], "s": "а×b=(2·1−1·0, 1·2−1·1, 1·0−2·2)=(2,1,−4).", "id": "t2_3"}, {"q": "Ако су три вектора компланарна, колики је њихов мешовити производ?", "type": "n", "a": 0, "s": "За компланарне векторе [а,b,c]=0.", "id": "t2_4"}, {"q": "Ако је [а,b,c]=24, одреди запремину паралелепипеда.", "type": "n", "a": 24, "s": "V=|[а,b,c]|=|24|=24.", "id": "t2_5"}]]};
+const allTasks=[...DATA.practice,...DATA.tests.flat()];
+function card(t,i){return `<article class="task"><span class="tag">Задатак ${i}</span><p><b>${t.q}</b></p><p class="hint">${t.type==='v'?'Прихватљив запис вектора: (x,y,z), на пример (2,-1,3), или 2,-1,3. Унеси три координате редом, раздвојене зарезима.':'Прихватљив запис: један број, на пример -6, 0 или 12.'} На телефону користи обичну цртицу за минус.</p><div class="answerrow"><input id="${t.id}" type="text" inputmode="text" autocomplete="off" placeholder="${t.type==='v'?'(x,y,z) — нпр. 2,-1,3':'Унеси број'}"><button class="action" onclick="check('${t.id}')">${t.id[0]==='p'?'Потврди':'Провери'}</button></div><div id="${t.id}fb" class="feedback" aria-live="polite"></div><button id="${t.id}btn" class="action secondary" style="display:none;margin-top:8px" onclick="document.getElementById('${t.id}sol').classList.add('show')">Прикажи поступак</button><div id="${t.id}sol" class="solution">${t.s}</div></article>`}
+function vec(s){const a=s.trim().replace(/[()[\\]]/g,'').replace(/;/g,',').split(/[\\s,]+/).filter(Boolean).map(Number);return a.length===3&&a.every(Number.isFinite)?a:null}
+function sound(ok){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const c=new C(),g=c.createGain();g.connect(c.destination);g.gain.value=.12;if(ok){[523,659,784,1046].forEach((f,i)=>{let o=c.createOscillator(),v=c.createGain();o.type='triangle';o.frequency.value=f;o.connect(v);v.connect(g);v.gain.setValueAtTime(.001,c.currentTime+i*.13);v.gain.exponentialRampToValueAtTime(.2,c.currentTime+i*.13+.03);v.gain.exponentialRampToValueAtTime(.001,c.currentTime+i*.13+.12);o.start(c.currentTime+i*.13);o.stop(c.currentTime+i*.13+.14)})}else{let o=c.createOscillator();o.type='sawtooth';o.frequency.setValueAtTime(260,c.currentTime);o.frequency.linearRampToValueAtTime(130,c.currentTime+.35);o.connect(g);o.start();o.stop(c.currentTime+.38)}setTimeout(()=>c.close(),900)}catch(e){}}
+function check(id){let t=allTasks.find(x=>x.id===id),raw=document.getElementById(id).value.trim(),fb=document.getElementById(id+'fb');if(!raw){fb.textContent='Прво унеси одговор.';fb.className='feedback bad';return}let ok;if(t.type==='v'){let a=vec(raw);ok=!!a&&a.every((x,i)=>Math.abs(x-t.a[i])<1e-8)}else{let n=Number(raw.replace(',','.'));ok=Number.isFinite(n)&&Math.abs(n-t.a)<1e-8}fb.textContent=ok?'ЈЕЕЕЕ! Тачно! Одлично!':'Није тачно. Покушај поново и провери знакове и редослед координата.';fb.className='feedback '+(ok?'good':'bad');sound(ok);document.getElementById(id+'btn').style.display='inline-block'}
+function tab(id,b){document.querySelectorAll('.panel').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected','false'));b.setAttribute('aria-selected','true')}
+document.getElementById('practice').innerHTML=DATA.practice.map((t,i)=>card(t,i+1)).join('');
+DATA.tests.forEach((g,i)=>document.getElementById('test'+(i+1)).innerHTML=g.map((t,j)=>card(t,j+1)).join(''));
+</script></body></html>
