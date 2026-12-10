@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="sr-Cyrl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Решавање правоуглог троугла</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#17243a;font:16px/1.6 system-ui,sans-serif}header{background:linear-gradient(120deg,#173c72,#2869b5);color:white;padding:26px 16px}.wrap{max-width:960px;margin:auto;padding:0 13px}h1{font-size:clamp(1.5rem,4vw,2.2rem);margin:0}nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.tab{padding:11px 14px;border:1px solid #d8e2ef;border-radius:10px;background:white;color:#17243a;font-weight:bold;cursor:pointer}.tab[aria-selected=true],.action{background:#2459a6;color:white}.panel{display:none;padding-bottom:25px}.panel.active{display:block}.card,.task{background:white;border:1px solid #d8e2ef;border-radius:14px;padding:16px;margin-bottom:14px}.formula{background:#eff5fd;border-left:4px solid #2459a6;padding:11px 14px;margin:10px 0;border-radius:7px;font-weight:650}.diagram{width:100%;max-height:300px;background:#fbfdff;border:1px solid #d8e2ef;border-radius:12px;margin:10px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.frac{display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;line-height:1.15}.frac span:first-child{border-bottom:1px solid;padding:0 4px 2px}.frac span:last-child{padding:2px 4px 0}.tag{display:inline-block;background:#eaf1fb;border-radius:20px;padding:2px 10px;font-size:.85rem}.hint{color:#59677e;font-size:.92rem}.answerrow{display:flex;gap:8px;flex-wrap:wrap}.answerrow input{flex:1;min-width:180px;padding:12px;border:1px solid #aab8cc;border-radius:9px;font-size:17px}.action{border:0;border-radius:9px;padding:11px 15px;font-weight:bold;cursor:pointer}.secondary{background:#eaf0f8;color:#17243a}.feedback{font-weight:bold;margin-top:8px}.good{color:#147a45}.bad{color:#b42318}.solution{display:none;background:#f0f8f2;border-left:4px solid #16834a;padding:12px;margin-top:9px}.solution.show{display:block}.note{background:#fff8e8;border-left:4px solid #d18a12;padding:10px;border-radius:7px}footer{text-align:center;color:#64748b;padding:20px}@media(max-width:600px){.tab{flex:1 1 42%}.answerrow input{min-width:100%}.answerrow button{flex:1}}
+</style></head><body>
+<header><div class="wrap"><h1>Решавање правоуглог троугла</h1><p>Математика — први разред средње школе</p></div></header>
+<div class="wrap"><nav aria-label="Наставне картице">
+<button class="tab" type="button" aria-selected="true" data-tab="intro">Укратко</button><button class="tab" type="button" aria-selected="false" data-tab="practice">Вежбај — 10 задатака</button><button class="tab" type="button" aria-selected="false" data-tab="test1">Тест 1</button><button class="tab" type="button" aria-selected="false" data-tab="test2">Тест 2</button>
+</nav><main>
+<section id="intro" class="panel active">
+<div class="card"><h2>1. Елементи правоуглог троугла</h2><p>Правоугли троугао има један прав угао (90°), две катете и хипотенузу. Хипотенуза је наспрам правог угла и најдужа је страница.</p>
+<div class="grid"><svg viewBox="0 0 440 270" class="diagram" role="img" aria-label="Правоугли троугао са означеним страницама"><path d="M55 220L365 220L365 35Z" fill="#e8f1ff" stroke="#2459a6" stroke-width="4"/><path d="M338 220V193H365" fill="none" stroke="#17243a" stroke-width="2"/><path d="M105 220A50 50 0 0 0 101 198" fill="none" stroke="#d97706" stroke-width="3"/><g fill="#17243a" font-size="21" font-weight="bold"><text x="112" y="198">α</text><text x="380" y="60">β</text><text x="200" y="250">b</text><text x="378" y="145">a</text><text x="190" y="115" transform="rotate(-31 190 115)">c</text><text x="339" y="210" font-size="14">90°</text></g></svg>
+<svg viewBox="0 0 440 270" class="diagram" role="img" aria-label="Углови алфа и бета су комплементни"><path d="M55 220L365 220L365 35Z" fill="#f1f7ff" stroke="#2459a6" stroke-width="4"/><path d="M338 220V193H365" fill="none" stroke="#17243a" stroke-width="2"/><path d="M115 220A60 60 0 0 0 110 194" fill="none" stroke="#d97706" stroke-width="3"/><g fill="#17243a" font-size="21" font-weight="bold"><text x="120" y="194">α</text><text x="330" y="105">β</text><text x="135" y="70">α + β = 90°</text></g></svg></div>
+<div class="formula">a и b — катете; c — хипотенуза; α и β — оштри углови. α + β = 90°.</div></div>
+<div class="card"><h2>2. Питагорина теорема</h2><p>Квадрат хипотенузе једнак је збиру квадрата катета.</p><div class="formula" style="text-align:center;font-size:1.2rem">a² + b² = c²</div><div class="formula">c = √(a² + b²)<br>a = √(c² − b²)<br>b = √(c² − a²)</div><p>Када су познате две странице, овим формулама одређујемо трећу.</p></div>
+<div class="card"><h2>3. Тригонометријске функције угла α</h2><p>У односу на угао α, катета a је наспрамна, а катета b прилежна.</p><div class="grid"><svg viewBox="0 0 440 250" class="diagram" role="img" aria-label="Наспрамна и прилежна катета"><path d="M55 205L365 205L365 35Z" fill="#e8f1ff" stroke="#2459a6" stroke-width="4"/><path d="M338 205V178H365" fill="none" stroke="#17243a" stroke-width="2"/><text x="112" y="187" font-size="20" fill="#17243a">α</text><text x="195" y="232" font-size="17" fill="#17243a">прилежна b</text><text x="372" y="120" font-size="16" fill="#17243a">наспрамна a</text><text x="190" y="100" font-size="17" fill="#17243a" transform="rotate(-29 190 100)">хипотенуза c</text></svg>
+<div><div class="formula">sin α = <span class="frac"><span>a</span><span>c</span></span></div><div class="formula">cos α = <span class="frac"><span>b</span><span>c</span></span></div><div class="formula">tg α = <span class="frac"><span>a</span><span>b</span></span></div><div class="formula">ctg α = <span class="frac"><span>b</span><span>a</span></span></div></div></div><p>За други оштар угао β катете мењају улоге: sin β = b/c, cos β = a/c, tg β = b/a.</p></div>
+<div class="card"><h2>4. Како решавамо троугао?</h2><ul><li>Ако су познате две странице, применимо Питагорину теорему, па тригонометријске функције.</li><li>Ако су познати хипотенуза и угао: a = c · sin α, b = c · cos α.</li><li>Ако су познате катета b и угао α: a = b · tg α, c = b / cos α.</li><li>Други оштар угао је β = 90° − α.</li></ul><p class="note">При рачунању углова калкулатор мора бити у режиму DEG (степени).</p></div>
+<div class="card"><h2>5. Решени примери</h2><h3>Пример 1 — познате су две катете</h3><p>Дато је a = 3 cm и b = 4 cm.</p><p>c = √(3² + 4²) = √25 = 5 cm.</p><p>tg α = 3/4, па је α ≈ 36,87°. Зато је β = 90° − 36,87° = 53,13°.</p><div class="note">Решење: c = 5 cm, α ≈ 36,87°, β ≈ 53,13°.</div>
+<h3>Пример 2 — позната је хипотенуза и угао</h3><p>Дато је c = 10 cm и α = 30°.</p><p>a = c · sin 30° = 10 · 0,5 = 5 cm.</p><p>b = c · cos 30° ≈ 10 · 0,866 = 8,66 cm; β = 60°.</p>
+<h3>Пример 3 — позната је катета и угао</h3><p>Дато је b = 6 cm и α = 40°.</p><p>a = b · tg 40° ≈ 6 · 0,8391 = 5,03 cm.</p><p>c = b / cos 40° ≈ 6 / 0,7660 = 7,83 cm.</p></div>
+<div class="card"><h2>6. Подсетник за проверу</h2><ol><li>Нацртај скицу и означи прав угао.</li><li>Хипотенуза мора бити најдужа страница.</li><li>Провери Питагорину теорему: a² + b² = c².</li><li>Провери да ли је збир оштрих углова 90°.</li><li>Запиши мерне јединице и заокружи тек на крају.</li></ol></div>
+</section>
+<section id="practice" class="panel"><div class="card"><h2>Вежбај — 10 задатака</h2><p>Унеси број или децимални број. Дозвољени су зарез и тачка. Углове заокружи на две децимале.</p></div></section>
+<section id="test1" class="panel"><div class="card"><h2>Тест 1</h2><p>Унеси тражену вредност. Углове заокружи на две децимале.</p></div></section>
+<section id="test2" class="panel"><div class="card"><h2>Тест 2</h2><p>Унеси тражену вредност. Дужине заокружи на две децимале.</p></div></section>
+</main></div><footer>Интерактивни материјал · Поступак се откључава након провере одговора.</footer>
+<script>
+(function(){
+"use strict";
+const DATA={
+practice:[
+["p1","Катете су a = 6 cm и b = 8 cm. Одреди хипотенузу c (cm).",10,.01,"c = √(6² + 8²) = √100 = 10 cm."],
+["p2","Катете су a = 5 cm и b = 12 cm. Одреди хипотенузу c (cm).",13,.01,"c = √(5² + 12²) = √169 = 13 cm."],
+["p3","Хипотенуза је c = 10 cm, а катета a = 6 cm. Одреди b (cm).",8,.01,"b = √(c² − a²) = √(100 − 36) = 8 cm."],
+["p4","Један оштар угао је α = 35°. Одреди β (степени).",55,.01,"β = 90° − α = 90° − 35° = 55°."],
+["p5","Хипотенуза је 12 cm, а α = 30°. Одреди катету a (cm).",6,.02,"a = c · sin α = 12 · sin 30° = 12 · 0,5 = 6 cm."],
+["p6","Хипотенуза је 20 cm, а α = 60°. Одреди катету b (cm).",10,.02,"b = c · cos α = 20 · cos 60° = 20 · 0,5 = 10 cm."],
+["p7","Наспрамна катета је 9 cm, а прилежна 12 cm. Израчунај tg α.",.75,.01,"tg α = 9/12 = 3/4 = 0,75."],
+["p8","Катете су a = 7 cm и b = 7 cm. Одреди угао α (степени).",45,.02,"tg α = 7/7 = 1, па је α = 45°."],
+["p9","Хипотенуза је 15 cm, а катета a = 9 cm. Израчунај sin α.",.6,.01,"sin α = a/c = 9/15 = 0,6."],
+["p10","Катете су a = 8 cm и b = 15 cm. Одреди угао α (степени).",28.07,.03,"tg α = 8/15. α = arctg(8/15) ≈ 28,07°."]
+],
+tests:[
+[
+["a1","Катете су 9 cm и 12 cm. Одреди хипотенузу (cm).",15,.01,"c = √(9² + 12²) = √225 = 15 cm."],
+["a2","Хипотенуза је 13 cm, а једна катета 5 cm. Одреди другу катету (cm).",12,.01,"b = √(13² − 5²) = √144 = 12 cm."],
+["a3","Један оштар угао је 27°. Одреди други оштар угао (степени).",63,.01,"β = 90° − 27° = 63°."],
+["a4","Хипотенуза је 14 cm, а α = 30°. Одреди катету a (cm).",7,.02,"a = c · sin α = 14 · 0,5 = 7 cm."],
+["a5","Наспрамна и прилежна катета су једнаке. Одреди α (степени).",45,.02,"tg α = 1, па је α = 45°."]
+],
+[
+["b1","Катете су 8 cm и 15 cm. Одреди хипотенузу (cm).",17,.01,"c = √(8² + 15²) = √289 = 17 cm."],
+["b2","Хипотенуза је 25 cm, а једна катета 7 cm. Одреди другу катету (cm).",24,.01,"b = √(25² − 7²) = √576 = 24 cm."],
+["b3","Угао α = 38°. Одреди β (степени).",52,.01,"β = 90° − 38° = 52°."],
+["b4","Хипотенуза је 18 cm, а α = 60°. Одреди прилежну катету b (cm).",9,.02,"b = c · cos α = 18 · 0,5 = 9 cm."],
+["b5","sin α = 0,8. Одреди α (степени, на две децимале).",53.13,.03,"α = arcsin(0,8) ≈ 53,13°."]
+]
+]
+};
+const all=DATA.practice.concat(DATA.tests[0],DATA.tests[1]);
+function task(t,i,label){return '<article class="task"><span class="tag">Задатак '+i+'</span><p><b>'+t[1]+'</b></p><p class="hint">Унеси број (нпр. 10, 0,75 или 28,07). Можеш користити зарез или тачку.</p><div class="answerrow"><input id="'+t[0]+'" type="text" inputmode="decimal" autocomplete="off" placeholder="Унеси резултат"><button type="button" class="action" data-check="'+t[0]+'">'+label+'</button></div><div id="'+t[0]+'fb" class="feedback" aria-live="polite"></div><button type="button" id="'+t[0]+'show" class="action secondary" style="display:none;margin-top:8px" data-solution="'+t[0]+'">Прикажи поступак</button><div id="'+t[0]+'sol" class="solution">'+t[4]+'</div></article>'}
+function parse(s){s=String(s).trim().replace(/\s/g,"").replace(",",".").replace("−","-");if(!s)return NaN;return /^[-+]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(s)?Number(s):NaN}
+function check(id){const t=all.filter(x=>x[0]===id)[0],inp=document.getElementById(id),fb=document.getElementById(id+"fb");if(!t||!inp||!fb)return;if(!inp.value.trim()){fb.textContent="Прво унеси резултат.";fb.className="feedback bad";return}const n=parse(inp.value),ok=Number.isFinite(n)&&Math.abs(n-t[2])<=t[3];fb.textContent=ok?"Тачно! Браво!":"Није тачно. Провери формулу и рачун, па покушај поново.";fb.className="feedback "+(ok?"good":"bad");document.getElementById(id+"show").style.display="inline-block"}
+function switchTab(id){document.querySelectorAll("main .panel").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll("nav .tab").forEach(b=>b.setAttribute("aria-selected",String(b.dataset.tab===id)))}
+function init(){document.getElementById("practice").innerHTML='<div class="card"><h2>Вежбај — 10 задатака</h2><p>Потврди сваки одговор. После провере можеш да отвориш поступак.</p></div>'+DATA.practice.map((t,i)=>task(t,i+1,"Потврди")).join("");DATA.tests.forEach((g,i)=>document.getElementById("test"+(i+1)).innerHTML='<div class="card"><h2>Тест '+(i+1)+'</h2><p>Провери сваки одговор. Поступак се откључава после провере.</p></div>'+g.map((t,j)=>task(t,j+1,"Провери")).join(""));document.addEventListener("click",e=>{const tab=e.target.closest("button[data-tab]");if(tab){switchTab(tab.dataset.tab);return}const chk=e.target.closest("button[data-check]");if(chk){check(chk.dataset.check);return}const sol=e.target.closest("button[data-solution]");if(sol){const box=document.getElementById(sol.dataset.solution+"sol");if(box)box.classList.add("show")}})}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+})();
+</script></body></html>
