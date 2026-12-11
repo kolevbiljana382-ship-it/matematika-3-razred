@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="sr-Cyrl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Припрема за други писмени задатак</title>
+<style>
+:root{--blue:#2457a6;--pale:#eef4ff;--ink:#172033;--muted:#5d687b}
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:var(--ink);font:16px/1.55 Arial,sans-serif}
+header{background:#173b72;color:white;padding:25px 16px;text-align:center}header h1{margin:0 0 8px;font-size:clamp(1.4rem,4vw,2rem)}header p{margin:0}
+main{max-width:960px;margin:20px auto;padding:0 14px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tab{border:0;border-radius:10px;padding:12px 18px;background:#dce5f3;color:#173b72;font-weight:bold;cursor:pointer}.tab.active{background:var(--blue);color:white}
+.panel{display:none}.panel.active{display:block}.card,.question{background:white;border-radius:13px;padding:18px;margin:14px 0;box-shadow:0 2px 10px #16294a12}
+h2{color:#173b72;margin-top:0}h3{margin:4px 0 10px;color:#244d87}.formula{background:var(--pale);border-left:4px solid #6d91ce;padding:10px 13px;margin:9px 0;border-radius:5px}
+.note,.meta{color:var(--muted);font-size:.92rem}input[type=text]{width:100%;max-width:380px;padding:12px;border:1px solid #aeb9ca;border-radius:8px;font-size:1rem;margin:8px 0}
+button.action{background:var(--blue);color:white;border:0;border-radius:8px;padding:10px 15px;font-weight:bold;cursor:pointer;margin:5px 6px 5px 0}button.secondary{background:#e8edf5;color:#1c3e70}button:disabled{opacity:.5;cursor:not-allowed}
+.feedback{padding:10px;border-radius:8px;margin-top:8px;display:none}.correct{display:block;background:#e7f6ee;color:#145c3b}.wrong{display:block;background:#fff0ee;color:#8f2119}
+.solution{display:none;background:#f5f8fc;padding:13px;border-radius:8px;margin-top:10px;border:1px solid #dce5f1}
+.progress{height:12px;background:#e1e7f0;border-radius:20px;overflow:hidden;margin:12px 0}.bar{height:100%;width:0;background:#25845c;transition:width .2s}#summary{display:none}
+.tag{display:inline-block;background:#eaf0fa;color:#244d87;border-radius:20px;padding:3px 9px;font-size:.82rem;margin:2px}
+footer{text-align:center;color:var(--muted);padding:25px 10px;font-size:.9rem}
+@media(max-width:560px){.card,.question{padding:14px}.tab{flex:1;padding:11px 8px}}
+</style>
+</head>
+<body>
+<header><h1>Припрема за други писмени задатак</h1><p>Математика · 1. разред средње школе</p></header>
+<main>
+<div class="tabs"><button class="tab active" data-tab="remind">Подсети се...</button><button class="tab" data-tab="practice">Припреми се</button></div>
+<section id="remind" class="panel active">
+<div class="card"><h2>1. Директна и обрнута пропорционалност</h2>
+<div class="formula"><b>Директна пропорционалност:</b> y/x = k, односно y₁ : y₂ = x₁ : x₂. Ако се једна величина увећа неколико пута, исто толико пута увећава се и друга.</div>
+<div class="formula"><b>Обрнута пропорционалност:</b> x · y = k, односно x₁ · y₁ = x₂ · y₂. Ако се једна величина увећа неколико пута, друга се толико пута смањује.</div>
+<p>Код сложеног сразмерног рачуна испитујемо зависност тражене величине од сваке дате величине посебно, па множимо почетну вредност одговарајућим односима.</p></div>
+<div class="card"><h2>2. Рачун поделе и рачун мешања</h2>
+<div class="formula"><b>Подела у размери</b> a : b : c: саберемо делове размере. Један део добијамо дељењем укупне величине тим збиром, а затим множимо бројем делова сваког учесника.</div>
+<div class="formula"><b>Мешање:</b> укупна вредност пре мешања једнака је укупној вредности после мешања. За две количине: c₁x + c₂y = c(x + y), где су c₁ и c₂ цене, а c цена мешавине.</div></div>
+<div class="card"><h2>3. Процентни и промилни рачун</h2>
+<div class="formula">p% = p/100  p‰ = p/1000</div><div class="formula">Део = основица · p/100  Проценат = део / основица · 100</div>
+<div class="formula">После повећања за p%: стара вредност · (1 + p/100).</div><div class="formula">После снижења за p%: стара вредност · (1 − p/100).</div>
+<p>Узастопне процентуалне промене рачунају се једна за другом, а не простим сабирањем процената.</p></div>
+<div class="card"><h2>4. Каматни рачун – проста камата</h2>
+<div class="formula">G – главница; p – годишња каматна стопа у процентима; K – камата; g – број година; m – број месеци; d – број дана; Gu – увећана главница.</div>
+<div class="formula">За године: K = G · p · g / 100</div><div class="formula">За месеце: K = G · p · m / 1200</div>
+<div class="formula">За дане (комерцијална година од 360 дана): K = G · p · d / 36000</div><div class="formula">Gu = G + K</div></div>
+<div class="card"><h2>5. Тригонометријске функције оштрог угла</h2><p>У правоуглом троуглу, у односу на угао α:</p>
+<div class="formula">sin α = наспрамна катета / хипотенуза</div><div class="formula">cos α = належућа катета / хипотенуза</div>
+<div class="formula">tg α = наспрамна катета / належућа катета = sin α / cos α</div><div class="formula">ctg α = належућа катета / наспрамна катета = cos α / sin α</div>
+<p>За оштар угао све четири вредности су позитивне. Важи и tg α · ctg α = 1.</p></div>
+<div class="card"><h2>6. Основне тригонометријске идентичности</h2>
+<div class="formula"><b>sin² α + cos² α = 1</b></div><div class="formula">1 + tg² α = 1 / cos² α</div>
+<div class="formula">1 + ctg² α = 1 / sin² α</div><div class="formula">tg α = sin α / cos α; ctg α = cos α / sin α</div>
+<p>Ако је угао оштар, при извлачењу квадратног корена узимамо позитивну вредност.</p></div>
+<div class="card"><h2>7. Решавање правоуглог троугла</h2>
+<div class="formula">α + β = 90°</div><div class="formula">a² + b² = c², где је c хипотенуза.</div>
+<div class="formula">sin α = a/c; cos α = b/c; tg α = a/b</div>
+<p>Да бисмо решили правоугли троугао, одређујемо све непознате странице и углове применом Питагорине теореме и тригонометријских односа. Калкулатор подесити на степене (DEG) када се рачуна угао.</p></div>
+<div class="card"><h2>Како да радиш интерактивне задатке?</h2><ol><li>Прочитај задатак и унеси тражену бројчану вредност.</li><li>Кликни на „Потврди одговор“.</li><li>Тек након потврде можеш да отвориш детаљан поступак.</li><li>На крају погледај извештај о успешности и областима које треба додатно да увежбаш.</li></ol><p class="note">Децимални број уноси са тачком или зарезом. Код резултата који нису коначни децимални број прихвата се приближна вредност.</p></div>
+</section>
+<section id="practice" class="panel">
+<div class="card"><h2>Интерактивни задаци</h2><p>Укупно 16 задатака. Сваки задатак носи један бод. Унеси бројчани резултат, без јединице мере.</p><div class="progress"><div class="bar" id="bar"></div></div><p id="count" class="note">Потврђено: 0 од 16</p></div>
+<div id="questions"></div>
+<div class="card" id="summary"><h2>Твој резултат</h2><h3 id="score"></h3><p id="message"></p><h3>Области које треба да увежбаш</h3><ul id="needs"></ul><button class="action" onclick="restart()">Понови припрему</button></div>
+</section></main><footer>Интерактивна припрема из математике · 1. разред</footer>
+<script>
+const tasks=[
+{area:"Директна пропорционалност",q:"За 4 kg кромпира плаћено је 320 динара. Колико кошта 7 kg кромпира по истој цени?",a:560,tol:.01,s:"Цена и маса су директно пропорционалне. Цена 1 kg је 320 : 4 = 80 динара. За 7 kg: 7 · 80 = 560 динара."},
+{area:"Обрнута пропорционалност",q:"Дванаест радника заврши посао за 10 дана. За колико дана ће исти посао завршити 15 радника истог учинка?",a:8,tol:.01,s:"Број радника и број дана су обрнуто пропорционални: 12 · 10 = 15 · x. Одатле је x = 120 : 15 = 8 дана."},
+{area:"Сложен сразмерни рачун",q:"Шест машина за 4 дана, радећи 5 часова дневно, произведе 1200 предмета. Колико предмета произведе 8 машина за 3 дана, радећи 6 часова дневно?",a:1440,tol:.01,s:"Број предмета директно зависи од броја машина, дана и часова: x = 1200 · (8/6) · (3/4) · (6/5) = 1440."},
+{area:"Рачун поделе",q:"Износ од 72 000 динара дели се у размери 2 : 3 : 7. Колики је највећи део?",a:42000,tol:.01,s:"Збир делова је 2 + 3 + 7 = 12. Један део је 72 000 : 12 = 6000. Највећи део је 7 · 6000 = 42 000 динара."},
+{area:"Рачун мешања",q:"Колико kg кафе по цени од 1000 динара/kg треба помешати са 6 kg кафе по цени од 1600 динара/kg да би цена мешавине била 1300 динара/kg?",a:6,tol:.01,s:"Нека је x количина јефтиније кафе. 1000x + 1600 · 6 = 1300(x + 6). Добијамо 1000x + 9600 = 1300x + 7800, па је 1800 = 300x и x = 6 kg."},
+{area:"Процентни рачун",q:"У одељењу има 32 ученика. Ако 25% ученика иде на такмичење, колико ученика иде на такмичење?",a:8,tol:.01,s:"Тражимо 25% од 32: 32 · 25/100 = 8 ученика."},
+{area:"Процентни рачун – промена цене",q:"Цена производа је 5000 динара. Најпре је повећана за 20%, а затим снижена за 10%. Колика је коначна цена?",a:5400,tol:.01,s:"После повећања: 5000 · 1,20 = 6000. После снижења: 6000 · 0,90 = 5400 динара."},
+{area:"Промилни рачун",q:"У месту са 18 000 становника стопа је 15‰. Колико становника одговара тој стопи?",a:270,tol:.01,s:"15‰ = 15/1000. Број становника је 18 000 · 15/1000 = 270."},
+{area:"Каматни рачун",q:"Главница од 60 000 динара уложена је по годишњој стопи од 4% на 6 месеци. Колика је проста камата?",a:1200,tol:.01,s:"За месеце важи K = G · p · m / 1200. K = 60 000 · 4 · 6 / 1200 = 1200 динара."},
+{area:"Каматни рачун – увећана главница",q:"Главница од 50 000 динара уложена је на годину дана по стопи од 6%. Колика је увећана главница на крају године?",a:53000,tol:.01,s:"Камата је K = 50 000 · 6 · 1 / 100 = 3000 динара. Увећана главница је Gu = G + K = 50 000 + 3000 = 53 000 динара."},
+{area:"Тригонометријске функције оштрог угла",q:"У правоуглом троуглу катете су 5 cm и 12 cm, а хипотенуза 13 cm. За угао α наспрам катете 5 cm одреди sin α. Унеси децимални број.",a:5/13,tol:.002,s:"sin α = наспрамна катета / хипотенуза = 5/13 = 0,384615... Прихвата се приближна вредност."},
+{area:"Тригонометријске функције оштрог угла",q:"Ако је sin α = 0,6 и α је оштар угао, колика је вредност cos α?",a:.8,tol:.001,s:"Из sin² α + cos² α = 1 следи cos² α = 1 − 0,36 = 0,64. Пошто је угао оштар, cos α је позитиван, па је cos α = 0,8."},
+{area:"Основне тригонометријске идентичности",q:"Ако је sin α = 3/5 и α је оштар угао, одреди cos α. Унеси децимални број.",a:.8,tol:.001,s:"sin² α + cos² α = 1. cos² α = 1 − 9/25 = 16/25. За оштар угао cos α = 4/5 = 0,8."},
+{area:"Основне тригонометријске идентичности",q:"Ако је tg α = 3/4, колика је вредност ctg α? Унеси децимални број.",a:4/3,tol:.002,s:"Важи tg α · ctg α = 1, па је ctg α = 1 : (3/4) = 4/3 = 1,3333..."},
+{area:"Решавање правоуглог троугла",q:"Правоугли троугао има хипотенузу 10 cm и један оштар угао од 30°. Колика је катета наспрам тог угла?",a:5,tol:.01,s:"sin 30° = 1/2. Важи sin 30° = a/10, па је a = 10 · 1/2 = 5 cm."},
+{area:"Решавање правоуглог троугла",q:"Лестве дужине 13 m прислоњене су уз зид. Доњи крај је удаљен 5 m од зида. На којој висини лестве додирују зид?",a:12,tol:.01,s:"Питагорина теорема: h² + 5² = 13². h² = 169 − 25 = 144, па је h = 12 m."}
+];
+const host=document.getElementById('questions');let state=tasks.map(()=>({checked:false,correct:false}));
+function render(){host.innerHTML='';tasks.forEach((t,i)=>{const d=document.createElement('article');d.className='question';d.innerHTML=`<div class="meta">Задатак ${i+1} од ${tasks.length} · <span class="tag">${t.area}</span></div><h3>${t.q}</h3><label for="ans${i}">Твој одговор:</label><br><input id="ans${i}" type="text" inputmode="decimal" placeholder="Унеси бројчани резултат" ${state[i].checked?'disabled':''}><br><button class="action" id="check${i}" ${state[i].checked?'disabled':''} onclick="checkAnswer(${i})">Потврди одговор</button><button class="action secondary" id="show${i}" ${state[i].checked?'':'disabled'} onclick="showSolution(${i})">Погледај поступак</button><div id="feed${i}" class="feedback"></div><div id="sol${i}" class="solution">${t.s}</div>`;host.appendChild(d);if(state[i].checked){document.getElementById('ans'+i).value=state[i].entry;updateCard(i)}});updateProgress()}
+function checkAnswer(i){const inp=document.getElementById('ans'+i),raw=inp.value.trim(),v=Number(raw.replace(',','.'));if(!raw||!Number.isFinite(v)){alert('Унеси бројчани одговор.');return}const ok=Math.abs(v-tasks[i].a)<=tasks[i].tol;state[i]={checked:true,correct:ok,entry:raw};inp.disabled=true;document.getElementById('check'+i).disabled=true;document.getElementById('show'+i).disabled=false;updateCard(i);updateProgress();if(state.every(x=>x.checked))showSummary()}
+function updateCard(i){const f=document.getElementById('feed'+i),s=state[i];f.className='feedback '+(s.correct?'correct':'wrong');f.textContent=s.correct?'Тачно! Одговор је прихваћен.':'Одговор није тачан. Погледај поступак и утврди у ком кораку је настала грешка.'}
+function showSolution(i){document.getElementById('sol'+i).style.display='block'}
+function updateProgress(){const n=state.filter(x=>x.checked).length;document.getElementById('count').textContent=`Потврђено: ${n} од ${tasks.length}`;document.getElementById('bar').style.width=(n/tasks.length*100)+'%'}
+function showSummary(){const good=state.filter(x=>x.correct).length;document.getElementById('summary').style.display='block';document.getElementById('score').textContent=`${good} / ${tasks.length} бодова (${Math.round(good/tasks.length*100)}%)`;document.getElementById('message').textContent=good>=14?'Одлично! Веома успешно владаш градивом.':good>=11?'Врло добро! Понови поступке код задатака које ниси тачно решила/решио.':good>=8?'Добро је што си проверио/проверила знање. Потребно је још вежбања.':'Потребно је систематично понављање формула и решавање основних примера.';const areas={};tasks.forEach((t,i)=>{if(!areas[t.area])areas[t.area]={bad:0,total:0};areas[t.area].total++;if(!state[i].correct)areas[t.area].bad++});const ul=document.getElementById('needs');ul.innerHTML='';Object.entries(areas).forEach(([name,v])=>{if(v.bad){const li=document.createElement('li');li.textContent=`${name}: нетачно ${v.bad} од ${v.total} задатка. Понови формуле и поступке из ове области.`;ul.appendChild(li)}});if(!ul.children.length){const li=document.createElement('li');li.textContent='Нема области са погрешним одговорима. Настави са задацима вишег нивоа.';ul.appendChild(li)}document.getElementById('summary').scrollIntoView({behavior:'smooth',block:'start'})}
+function restart(){state=tasks.map(()=>({checked:false,correct:false}));document.getElementById('summary').style.display='none';render();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));document.querySelectorAll('.panel').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById(b.dataset.tab).classList.add('active')}));
+render();
+</script></body></html>
