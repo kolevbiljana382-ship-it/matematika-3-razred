@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Припрема за други писмени задатак — 3. разред</title>
+<style>
+:root{--ink:#17233b;--blue:#2457a7;--pale:#eef4ff;--green:#e8f6ec;--red:#fff0ef;--gold:#fff7df}
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:var(--ink);font:16px/1.55 Arial,sans-serif}
+header{background:#183b70;color:white;padding:24px 16px;text-align:center}header h1{margin:0 0 6px;font-size:1.5rem}
+main{max-width:960px;margin:18px auto;padding:0 12px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+button{border:0;border-radius:10px;padding:11px 16px;background:var(--blue);color:white;font-weight:700;cursor:pointer}
+button.secondary{background:#64748b}button:disabled{opacity:.45;cursor:not-allowed}
+.tab{background:#dce7f8;color:#17345e}.tab.active{background:var(--blue);color:white}
+.panel,.card{background:white;border-radius:14px;padding:18px;margin:12px 0;box-shadow:0 2px 10px #14213b12}
+h2{font-size:1.25rem;margin-top:0}h3{margin-bottom:6px;color:#214d8e}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.formula{background:var(--pale);padding:10px;border-radius:9px;margin:7px 0}
+.frac{display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;line-height:1.1;margin:0 3px}
+.frac .top{border-bottom:1px solid currentColor;padding:0 4px 2px}.frac .bottom{padding:2px 4px 0}
+input{width:100%;padding:12px;border:1px solid #9aa9bd;border-radius:9px;font-size:1rem;margin:8px 0}
+.feedback{padding:12px;border-radius:9px;margin-top:10px}.ok{background:var(--green)}.bad{background:var(--red)}.hint{background:var(--gold)}
+.small{font-size:.92rem;color:#52627a}.hidden{display:none}.progress{height:10px;background:#e2e8f0;border-radius:8px;overflow:hidden}.bar{height:100%;background:#2f8a58;width:0}
+footer{text-align:center;color:#65748b;font-size:.85rem;padding:18px}
+@media(max-width:560px){header h1{font-size:1.2rem}.panel,.card{padding:14px}}
+</style></head><body>
+<header><h1>Припрема за други писмени задатак</h1><div>Математика — 3. разред средње школе</div></header>
+<main>
+<div class="tabs">
+<button class="tab active" id="tabRecall" onclick="showTab('recall')">Подсети се...</button>
+<button class="tab" id="tabPractice" onclick="showTab('practice')">Припреми се</button>
+</div>
+<section id="recall" class="panel">
+<h2>Подсети се...</h2>
+<div class="grid">
+<div><h3>Ваљак</h3><div class="formula">Pом = 2πrH</div><div class="formula">P = 2πr(H + r)</div><div class="formula">V = πr²H</div></div>
+<div><h3>Купа</h3><div class="formula">s² = r² + H²</div><div class="formula">Pом = πrs</div><div class="formula">P = πr(s + r)</div><div class="formula">V = <span class="frac"><span class="top">1</span><span class="bottom">3</span></span>πr²H</div></div>
+<div><h3>Лопта и полулопта</h3><div class="formula">P = 4πR²</div><div class="formula">V = <span class="frac"><span class="top">4</span><span class="bottom">3</span></span>πR³</div><div class="formula">Vполулопте = <span class="frac"><span class="top">2</span><span class="bottom">3</span></span>πR³</div><div class="formula">Закривљена површина полулопте = 2πR²</div></div>
+<div><h3>Сложена тела</h3><p>Запремине делова сабирај или одузимај. За спољашњу површину рачунај само споља видљиве делове. Додирне основе се не рачунају.</p></div>
+<div><h3>Лопта и коцка</h3><div class="formula">Уписана: R = a/2</div><div class="formula">Описана: R = a√3/2</div><p>Описана лопта пролази кроз темена; уписана додирује све стране.</p></div>
+<div><h3>Лопта и ваљак</h3><div class="formula">Лопта уписана у ваљак: r = R, H = 2R</div><p>Полупречник основе ваљка једнак је полупречнику лопте, а висина ваљка њеном пречнику.</p></div>
+<div><h3>Лопта и права купа</h3><p>Осни пресек купе је једнакокраки троугао. Центар описане лопте је центар описане кружнице тог троугла.</p><div class="formula">R = s²/(2H), где је s² = r² + H²</div></div>
+<div><h3>Скаларни производ</h3><div class="formula">a⃗ · b⃗ = a₁b₁ + a₂b₂ + a₃b₃</div><div class="formula">cos φ = (a⃗ · b⃗)/(|a⃗||b⃗|)</div><p>Позитиван производ: оштар угао; нула: прав угао; негативан: туп угао.</p></div>
+<div><h3>Векторски производ</h3><div class="formula">a⃗ × b⃗ = (a₂b₃ − a₃b₂, a₃b₁ − a₁b₃, a₁b₂ − a₂b₁)</div><p>Резултат је вектор нормалан на оба вектора. Његова дужина је површина паралелограма.</p></div>
+<div><h3>Мешовити производ</h3><div class="formula">[a⃗,b⃗,c⃗] = a⃗ · (b⃗ × c⃗)</div><p>Апсолутна вредност је запремина паралелепипеда. Ако је производ нула, вектори су компланарни.</p></div>
+</div>
+<p class="small">Напомена: r и R су полупречници, H је висина, s је изводница купе, π ≈ 3,14.</p>
+</section>
+<section id="practice" class="panel hidden">
+<h2>Припреми се — интерактивни задаци</h2>
+<p class="small">Унеси резултат, притисни „Потврди одговор“, а затим отвори поступак. За изразе са π или кореном прихватају се наведени еквивалентни записи.</p>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<p id="counter" class="small"></p>
+<div class="card">
+<div class="small" id="topic"></div><h3 id="question"></h3>
+<label for="answer">Твој одговор:</label><input id="answer" autocomplete="off" placeholder="Унеси одговор">
+<div class="tabs"><button onclick="checkAnswer()">Потврди одговор</button><button class="secondary" id="solutionBtn" onclick="toggleSolution()" disabled>Погледај поступак</button></div>
+<div id="feedback" class="feedback hidden"></div>
+<div id="solution" class="feedback hint hidden"></div>
+<div class="tabs" style="margin-top:12px"><button class="secondary" id="prev" onclick="move(-1)">Претходни</button><button id="next" onclick="move(1)">Следећи задатак</button></div>
+</div>
+<div id="summary" class="card hidden"></div>
+</section>
+</main><footer>Интерактивна припрема из математике</footer>
+<script>
+const tasks = [{"q": "Ваљак има r = 3 cm и H = 7 cm. Израчунај запремину.", "a": ["63π", "63 pi", "197.92"], "display": "V = πr²H = π · 3² · 7 = 63π cm³", "explain": "Квадрирај полупречник основе, помножи са висином и са π. Запремина се изражава у cm³.", "topic": "Ваљак"}, {"q": "Ваљак има r = 4 cm и H = 5 cm. Израчунај укупну површину.", "a": ["72π", "72 pi"], "display": "P = 2πr(H + r) = 2π · 4 · 9 = 72π cm²", "explain": "Укупна површина је омотач плус две кружне основе.", "topic": "Ваљак"}, {"q": "Купа има r = 5 cm и H = 12 cm. Одреди изводницу.", "a": ["13"], "display": "s = √(r² + H²) = √(25 + 144) = √169 = 13 cm", "explain": "Полупречник, висина и изводница граде правоугли троугао.", "topic": "Купа"}, {"q": "Купа има r = 3 cm и H = 6 cm. Израчунај запремину.", "a": ["18π", "18 pi"], "display": "V = (1/3)πr²H = (1/3) · π · 9 · 6 = 18π cm³", "explain": "Запремина купе је трећина запремине ваљка исте основе и висине.", "topic": "Купа"}, {"q": "Лопта има R = 4 cm. Израчунај површину.", "a": ["64π", "64 pi"], "display": "P = 4πR² = 4π · 16 = 64π cm²", "explain": "У формули за површину лопте користи се квадрат полупречника.", "topic": "Лопта"}, {"q": "Лопта има R = 3 cm. Израчунај запремину.", "a": ["36π", "36 pi"], "display": "V = (4/3)πR³ = (4/3)π · 27 = 36π cm³", "explain": "Кубирај полупречник и помножи са 4π/3.", "topic": "Лопта"}, {"q": "Ваљак и полулопта имају исти r = 2 cm. Висина ваљка је 5 cm. Израчунај укупну запремину.", "a": ["28π", "28 pi"], "display": "V = π·2²·5 + (2/3)π·2³ = 20π + (16/3)π = (76/3)π cm³", "explain": "Запремина сложеног тела је збир запремина ваљка и полулопте.", "topic": "Сложена тела"}, {"q": "Коцка има ивицу 4 cm. Одреди полупречник лопте описане око коцке.", "a": ["2√3", "2 root 3", "3.464"], "display": "R = d/2 = a√3/2 = 4√3/2 = 2√3 cm", "explain": "Полупречник описане лопте је половина просторне дијагонале коцке.", "topic": "Лопта и полиедри"}, {"q": "Коцка има ивицу 10 cm. Одреди полупречник лопте уписане у коцку.", "a": ["5"], "display": "2R = a, па је R = 10/2 = 5 cm", "explain": "Пречник уписане лопте једнак је ивици коцке.", "topic": "Лопта и полиедри"}, {"q": "Лопта полупречника 4 cm уписана је у ваљак. Колика је висина ваљка?", "a": ["8"], "display": "H = 2R = 2 · 4 = 8 cm", "explain": "Лопта додирује обе основе ваљка, па је висина једнака пречнику лопте.", "topic": "Лопта и ваљак"}, {"q": "Права купа има r = 3 cm и H = 4 cm. Колики је полупречник описане лопте?", "a": ["25/8", "3.125"], "display": "s = 5 cm; R = s²/(2H) = 25/8 cm", "explain": "Осни пресек купе је троугао. Полупречник описане кружнице тог троугла једнак је полупречнику описане лопте.", "topic": "Лопта и купа"}, {"q": "a⃗ = (1, 2, 3), b⃗ = (2, 0, −1). Израчунај a⃗ · b⃗.", "a": ["-1", "−1"], "display": "a⃗ · b⃗ = 1·2 + 2·0 + 3·(−1) = 2 − 3 = −1", "explain": "Помножи одговарајуће координате и сабери производе. Негативан производ значи да је угао туп.", "topic": "Скаларни производ"}, {"q": "a⃗ = (1, 0, 0), b⃗ = (0, 2, 0). Израчунај a⃗ × b⃗.", "a": ["(0,0,2)", "0, 0, 2"], "display": "a⃗ × b⃗ = (0, 0, 2)", "explain": "Векторски производ је нормалан на оба дата вектора. За ове векторе добија се вектор у z-смеру.", "topic": "Векторски производ"}, {"q": "a⃗ = (1, 0, 0), b⃗ = (0, 2, 0), c⃗ = (0, 0, 3). Израчунај мешовити производ.", "a": ["6"], "display": "[a⃗,b⃗,c⃗] = a⃗ · (b⃗ × c⃗) = 1 · 6 = 6", "explain": "Мешовити производ је оријентисана запремина; запремина паралелепипеда је његова апсолутна вредност.", "topic": "Мешовити производ"}, {"q": "Ако је a⃗ · b⃗ = 0 и оба вектора су ненулта, какав је угао између њих?", "a": ["90", "прав", "прав угао"], "display": "a⃗ · b⃗ = |a⃗||b⃗|cosφ = 0. Пошто су дужине ненулте, cosφ = 0, па је φ = 90°.", "explain": "Нулти скаларни производ ненултих вектора значи да су вектори нормални.", "topic": "Скаларни производ"}];
+let index=0, checked={}, mistakes={};
+function showTab(which){
+ document.getElementById('recall').classList.toggle('hidden',which!=='recall');
+ document.getElementById('practice').classList.toggle('hidden',which!=='practice');
+ document.getElementById('tabRecall').classList.toggle('active',which==='recall');
+ document.getElementById('tabPractice').classList.toggle('active',which==='practice');
+}
+function norm(s){return (s||'').toLowerCase().replace(/[−–]/g,'-').replace(/\\s+/g,'').replace(/π/g,'pi').replace(/,/g,'.').replace(/²/g,'^2').replace(/³/g,'^3');}
+function render(){
+ const t=tasks[index];document.getElementById('topic').textContent=t.topic+' • Задатак '+(index+1)+' од '+tasks.length;
+ document.getElementById('question').textContent=t.q;document.getElementById('answer').value=checked[index]?.answer||'';
+ document.getElementById('feedback').classList.add('hidden');document.getElementById('solution').classList.add('hidden');
+ document.getElementById('solutionBtn').disabled=!checked[index];document.getElementById('prev').disabled=index===0;
+ document.getElementById('next').textContent=index===tasks.length-1?'Заврши':'Следећи задатак';
+ document.getElementById('counter').textContent='Потврђено: '+Object.keys(checked).length+' / '+tasks.length;
+ document.getElementById('bar').style.width=(Object.keys(checked).length/tasks.length*100)+'%';
+ document.getElementById('summary').classList.add('hidden');
+}
+function checkAnswer(){
+ const t=tasks[index], val=document.getElementById('answer').value.trim();
+ if(!val){alert('Прво унеси одговор.');return;}
+ const n=norm(val), correct=t.a.some(a=>norm(a)===n);
+ checked[index]={answer:val,correct};
+ if(!correct)mistakes[t.topic]=(mistakes[t.topic]||0)+1;
+ const f=document.getElementById('feedback');f.className='feedback '+(correct?'ok':'bad');
+ f.textContent=correct?'Тачно! Одлично. Сада можеш да погледаш поступак.':'Одговор није препознат као тачан. Провери формулу и рачунање, па погледај поступак.';
+ document.getElementById('solutionBtn').disabled=false;
+ document.getElementById('counter').textContent='Потврђено: '+Object.keys(checked).length+' / '+tasks.length;
+ document.getElementById('bar').style.width=(Object.keys(checked).length/tasks.length*100)+'%';
+}
+function toggleSolution(){
+ const t=tasks[index],s=document.getElementById('solution');
+ s.innerHTML='<b>Поступак:</b><br>'+t.display+'<br><br>'+t.explain;
+ s.classList.toggle('hidden');
+}
+function move(d){
+ if(index===tasks.length-1 && d===1){showSummary();return;}
+ index=Math.max(0,Math.min(tasks.length-1,index+d));render();
+}
+function showSummary(){
+ document.getElementById('summary').classList.remove('hidden');
+ let done=Object.keys(checked).length,good=Object.values(checked).filter(x=>x.correct).length;
+ let pct=Math.round(good/tasks.length*100);
+ let msg=pct>=85?'Одлично савладавање градива. Настави са сложенијим задацима.':pct>=60?'Добро напредујеш. Понови формуле и обрати пажњу на поступак.':'Потребно је додатно вежбање. Врати се на картицу „Подсети се...“ и понови основне формуле.';
+ let err=Object.keys(mistakes).length?Object.entries(mistakes).map(([k,v])=>k+' ('+v+' грешака)').join(', '):'Нема забележених погрешних одговора.';
+ document.getElementById('summary').innerHTML='<h2>Твој резултат</h2><p><b>'+good+' од '+tasks.length+'</b> тачних одговора ('+pct+'%). Потврђено је '+done+' задатака.</p><p>'+msg+'</p><p><b>Области у којима је било грешака:</b> '+err+'</p><p><b>Шта да увежбаш:</b> формуле за површину и запремину, разликовање спољашњих и додирних површина, геометријске везе уписане/описане лопте и рачунање координата векторских производа — према областима у којима су забележене грешке.</p><button onclick="index=0;render();document.getElementById(\\'summary\\').classList.add(\\'hidden\\')">Понови припрему</button>';
+ document.getElementById('summary').scrollIntoView({behavior:'smooth'});
+}
+render();
+</script></body></html>
