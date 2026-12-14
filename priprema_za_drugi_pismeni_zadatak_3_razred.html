@@ -70,7 +70,7 @@ function showTab(which){
  document.getElementById('tabRecall').classList.toggle('active',which==='recall');
  document.getElementById('tabPractice').classList.toggle('active',which==='practice');
 }
-function norm(s){return (s||'').toLowerCase().replace(/[−–]/g,'-').replace(/\\s+/g,'').replace(/π/g,'pi').replace(/,/g,'.').replace(/²/g,'^2').replace(/³/g,'^3');}
+function norm(s){return (s||'').toLowerCase().replace(/[−–]/g,'-').replace(/\s+/g,'').replace(/π/g,'pi').replace(/,/g,'.').replace(/²/g,'^2').replace(/³/g,'^3');}
 function render(){
  const t=tasks[index];document.getElementById('topic').textContent=t.topic+' • Задатак '+(index+1)+' од '+tasks.length;
  document.getElementById('question').textContent=t.q;document.getElementById('answer').value=checked[index]?.answer||'';
@@ -108,7 +108,8 @@ function showSummary(){
  let pct=Math.round(good/tasks.length*100);
  let msg=pct>=85?'Одлично савладавање градива. Настави са сложенијим задацима.':pct>=60?'Добро напредујеш. Понови формуле и обрати пажњу на поступак.':'Потребно је додатно вежбање. Врати се на картицу „Подсети се...“ и понови основне формуле.';
  let err=Object.keys(mistakes).length?Object.entries(mistakes).map(([k,v])=>k+' ('+v+' грешака)').join(', '):'Нема забележених погрешних одговора.';
- document.getElementById('summary').innerHTML='<h2>Твој резултат</h2><p><b>'+good+' од '+tasks.length+'</b> тачних одговора ('+pct+'%). Потврђено је '+done+' задатака.</p><p>'+msg+'</p><p><b>Области у којима је било грешака:</b> '+err+'</p><p><b>Шта да увежбаш:</b> формуле за површину и запремину, разликовање спољашњих и додирних површина, геометријске везе уписане/описане лопте и рачунање координата векторских производа — према областима у којима су забележене грешке.</p><button onclick="index=0;render();document.getElementById(\\'summary\\').classList.add(\\'hidden\\')">Понови припрему</button>';
+ document.getElementById('summary').innerHTML = `<h2>Твој резултат</h2><p><b>${good} од ${tasks.length}</b> тачних одговора (${pct}%). Потврђено је ${done} задатака.</p><p>${msg}</p><p><b>Области у којима је било грешака:</b> ${err}</p><p><b>Шта да увежбаш:</b> формуле за површину и запремину, разликовање спољашњих и додирних површина, геометријске везе уписане/описане лопте и рачунање координата векторских производа — према областима у којима су забележене грешке.</p><button id="restart">Понови припрему</button>`;
+ document.getElementById('restart').addEventListener('click', () => { index=0; render(); document.getElementById('summary').classList.add('hidden'); });
  document.getElementById('summary').scrollIntoView({behavior:'smooth'});
 }
 render();
