@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="sr-Cyrl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Припрема за други контролни задатак</title>
+<style>
+:root{--ink:#17243a;--blue:#2457a6;--pale:#eef4ff;--line:#d8e1ef;--green:#18794e;--red:#b42318;--gold:#946200}
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:var(--ink);font:16px/1.55 Arial,sans-serif}
+header{background:linear-gradient(120deg,#173b70,#2866b5);color:white;padding:28px 16px;text-align:center}
+header h1{margin:0 0 6px;font-size:clamp(23px,4vw,34px)}header p{margin:0;opacity:.95}
+main{max-width:1050px;margin:22px auto;padding:0 14px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.tab{border:1px solid var(--line);background:white;border-radius:12px;padding:13px 8px;font-weight:700;color:#24436f;cursor:pointer}
+.tab.active{background:var(--blue);color:white;border-color:var(--blue)}
+.panel{display:none;background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(15px,3vw,25px);box-shadow:0 5px 20px #1c355012}
+.panel.active{display:block}h2{margin-top:0;color:#173b70}h3{color:#24436f}
+.reminder{background:var(--pale);border-left:4px solid var(--blue);padding:14px 17px;border-radius:8px;margin:12px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.step{border:1px solid var(--line);padding:13px;border-radius:10px;background:#fbfcff}
+.math{font-family:"Cambria Math","Times New Roman",serif;font-size:1.13em;white-space:normal}
+.frac{display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;line-height:1.12;margin:0 .12em}
+.frac .top{border-bottom:1px solid currentColor;padding:0 .18em .08em}.frac .bottom{padding:.08em .18em 0}
+.task{border:1px solid var(--line);border-radius:13px;padding:16px;margin:15px 0;background:#fff}
+.task h3{margin:0 0 8px}.topic{font-size:.83em;color:#536783;font-weight:bold;text-transform:uppercase;letter-spacing:.04em}
+.problem{background:#f7f9fc;padding:11px;border-radius:8px;margin:9px 0}
+.field{margin:12px 0;padding:10px;border:1px solid #e1e7f0;border-radius:9px}
+.field label{display:block;font-weight:700;margin-bottom:6px}.field input{width:100%;padding:11px;border:1px solid #b9c7d9;border-radius:7px;font-size:16px}
+button{border:0;border-radius:8px;background:var(--blue);color:white;padding:10px 15px;font-weight:700;cursor:pointer;margin:5px 5px 5px 0}
+button:disabled{background:#aab6c6;cursor:not-allowed}.secondary{background:#52657f}.solution-btn{background:#18794e}
+.feedback{font-weight:700;margin:7px 0}.good{color:var(--green)}.bad{color:var(--red)}.hint{color:#536783;font-size:.92em}
+.solution{display:none;background:#f0faf5;border-left:4px solid var(--green);padding:13px;margin-top:12px;border-radius:8px}
+.summary{display:none;padding:16px;background:#f0f5ff;border-radius:10px;margin-top:18px;border:1px solid #cad9f2}
+.progress{height:9px;background:#e7edf5;border-radius:10px;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;background:#2b8a61;width:0}
+@media(max-width:620px){.tabs{grid-template-columns:repeat(2,1fr)}.tab{font-size:14px}.task{padding:12px}}
+</style>
+</head>
+<body>
+<header><h1>Припрема за други контролни задатак</h1><p>Збирови и доказивање дељивости · Математика · 3. разред средње школе</p></header>
+<main>
+<nav class="tabs" aria-label="Картице">
+<button class="tab active" data-tab="podsetnik">1. Подсетник</button>
+<button class="tab" data-tab="vezbaj">2. Вежбај</button>
+<button class="tab" data-tab="test1">3. Тест 1</button>
+<button class="tab" data-tab="test2">4. Тест 2</button>
+</nav>
+<section class="panel active" id="podsetnik">
+<h2>Математичка индукција – подсетник</h2>
+<p>Математичка индукција је метод доказивања тврђења која зависе од природног броја <span class="math">n</span>. Да бисмо доказали да тврђење <span class="math">P(n)</span> важи за сваки природан број из посматраног скупа, проверавамо три корака.</p>
+<div class="steps">
+<div class="step"><h3>1. База индукције</h3><p>Проверимо да ли тврђење важи за почетну вредност, најчешће <span class="math">n = 1</span>.</p></div>
+<div class="step"><h3>2. Индукцијска претпоставка</h3><p>Претпоставимо да тврђење важи за неки произвољан природан број <span class="math">k</span>.</p></div>
+<div class="step"><h3>3. Индукцијски корак</h3><p>На основу претпоставке докажемо да тврђење важи и за <span class="math">k + 1</span>.</p></div>
+</div>
+<div class="reminder"><b>Закључак:</b> Ако су база и индукцијски корак доказани, тврђење важи за све природне бројеве од почетне вредности.</div>
+<h3>Типичан поступак за доказивање збира</h3>
+<p>Запишемо збир за <span class="math">k + 1</span>, издвојимо последњи сабирак, применимо индукцијску претпоставку и средимо израз до формуле коју треба доказати.</p>
+<h3>Типичан поступак за доказивање дељивости</h3>
+<p>Израз за <span class="math">k + 1</span> преуредимо тако да се појави израз за <span class="math">k</span>, за који знамо да је дељив траженим бројем. Затим покажемо да је и преостали део дељив тим бројем.</p>
+</section>
+<section class="panel" id="vezbaj"><h2>Вежбај</h2><p>У сваком задатку попуни три поља редом. После сваког одговора притисни „Потврди“. Следећи корак се откључава након провере претходног. Детаљно решење постаје доступно тек када провериш сва три корака.</p><div id="practiceTasks"></div></section>
+<section class="panel" id="test1"><h2>Тест 1</h2><p>Реши свих пет задатака. Проверавај сваки корак редом. На крају добијаш процену савладаности и препоруку за даље вежбање.</p><div id="test1Tasks"></div><div class="summary" id="test1Summary"></div></section>
+<section class="panel" id="test2"><h2>Тест 2</h2><p>Реши свих пет задатака. Проверавај сваки корак редом. На крају добијаш процену савладаности и препоруку за даље вежбање.</p><div id="test2Tasks"></div><div class="summary" id="test2Summary"></div></section>
+</main>
+<script>
+const F=(a,b)=>`<span class="frac"><span class="top">${a}</span><span class="bottom">${b}</span></span>`;
+const tasks={
+practice:[
+{topic:"Збир",q:"Докажи да је 1 + 2 + … + n = n(n + 1) / 2.",base:"За n = 1: 1 = 1·2 / 2 = 1.",hyp:"Претпоставимо да је 1 + 2 + … + k = k(k + 1) / 2.",step:"За k + 1: k(k + 1) / 2 + (k + 1) = (k + 1)(k + 2) / 2.",sol:"База: за n = 1 обе стране су 1. Претпоставка: 1 + 2 + … + k = k(k + 1) / 2. Корак: додајемо k + 1: k(k + 1) / 2 + (k + 1) = (k + 1)(k + 2) / 2. То је формула за n = k + 1."},
+{topic:"Збир",q:"Докажи да је 1 + 3 + 5 + … + (2n − 1) = n².",base:"За n = 1: 1 = 1².",hyp:"Претпоставимо да је 1 + 3 + … + (2k − 1) = k².",step:"k² + (2k + 1) = (k + 1)².",sol:"База: 1 = 1². Претпоставка: збир првих k непарних бројева је k². За k + 1 додајемо следећи непаран број 2k + 1: k² + 2k + 1 = (k + 1)². Доказано."},
+{topic:"Збир",q:"Докажи да је 2 + 4 + 6 + … + 2n = n(n + 1).",base:"За n = 1: 2 = 1·2.",hyp:"Претпоставимо да је 2 + 4 + … + 2k = k(k + 1).",step:"k(k + 1) + 2(k + 1) = (k + 1)(k + 2).",sol:"База: за n = 1 добијамо 2 = 2. Претпоставка: збир првих k парних бројева је k(k + 1). За k + 1 додајемо 2(k + 1): k(k + 1) + 2(k + 1) = (k + 1)(k + 2), што је тражена формула."},
+{topic:"Збир",q:"Докажи да је 1² + 2² + … + n² = n(n + 1)(2n + 1) / 6.",base:"За n = 1: 1 = 1·2·3 / 6.",hyp:"Претпоставимо да је 1² + … + k² = k(k + 1)(2k + 1) / 6.",step:"k(k + 1)(2k + 1) / 6 + (k + 1)² = (k + 1)(k + 2)(2k + 3) / 6.",sol:"База: за n = 1 обе стране су 1. Претпоставка: збир квадрата до k има дату формулу. Додајемо (k + 1)² и издвајамо (k + 1): (k + 1)[k(2k + 1) + 6(k + 1)] / 6 = (k + 1)(k + 2)(2k + 3) / 6. Добијена је формула за k + 1."},
+{topic:"Збир",q:"Докажи да је 1 + 2 + 4 + … + 2ⁿ⁻¹ = 2ⁿ − 1.",base:"За n = 1: 1 = 2¹ − 1.",hyp:"Претпоставимо да је 1 + 2 + … + 2ᵏ⁻¹ = 2ᵏ − 1.",step:"(2ᵏ − 1) + 2ᵏ = 2ᵏ⁺¹ − 1.",sol:"База: за n = 1 важи 1 = 1. Претпоставка: збир до 2ᵏ⁻¹ једнак је 2ᵏ − 1. За k + 1 додајемо 2ᵏ: 2ᵏ − 1 + 2ᵏ = 2·2ᵏ − 1 = 2ᵏ⁺¹ − 1."},
+{topic:"Дељивост",q:"Докажи да је 5ⁿ − 1 дељиво са 4 за свако n ≥ 1.",base:"За n = 1: 5 − 1 = 4, дељиво са 4.",hyp:"Претпоставимо да је 5ᵏ − 1 = 4m, где је m цео број.",step:"5ᵏ⁺¹ − 1 = 5(5ᵏ − 1) + 4 = 20m + 4 = 4(5m + 1).",sol:"База: 5 − 1 = 4. Претпоставка: 5ᵏ − 1 = 4m. Корак: 5ᵏ⁺¹ − 1 = 5·5ᵏ − 1 = 5(5ᵏ − 1) + 4 = 20m + 4 = 4(5m + 1), па је дељиво са 4."},
+{topic:"Дељивост",q:"Докажи да је 3ⁿ − 1 дељиво са 2 за свако n ≥ 1.",base:"За n = 1: 3 − 1 = 2.",hyp:"Претпоставимо да је 3ᵏ − 1 = 2m.",step:"3ᵏ⁺¹ − 1 = 3(3ᵏ − 1) + 2 = 6m + 2 = 2(3m + 1).",sol:"База: 3 − 1 = 2. Претпоставка: 3ᵏ − 1 = 2m. Корак: 3ᵏ⁺¹ − 1 = 3(3ᵏ − 1) + 2 = 6m + 2 = 2(3m + 1), па је дељиво са 2."},
+{topic:"Дељивост",q:"Докажи да је 7ⁿ − 1 дељиво са 6 за свако n ≥ 1.",base:"За n = 1: 7 − 1 = 6.",hyp:"Претпоставимо да је 7ᵏ − 1 = 6m.",step:"7ᵏ⁺¹ − 1 = 7(7ᵏ − 1) + 6 = 42m + 6 = 6(7m + 1).",sol:"База: 7 − 1 = 6. Претпоставка: 7ᵏ − 1 = 6m. Корак: 7ᵏ⁺¹ − 1 = 7(7ᵏ − 1) + 6 = 42m + 6 = 6(7m + 1), што доказује дељивост са 6."},
+{topic:"Дељивост",q:"Докажи да је n³ − n дељиво са 6 за свако n ≥ 1.",base:"За n = 1: 1³ − 1 = 0, дељиво са 6.",hyp:"Претпоставимо да је k³ − k = 6m.",step:"(k + 1)³ − (k + 1) = (k³ − k) + 3k(k + 1) = 6m + 3k(k + 1).",sol:"База: 0 је дељиво са 6. Претпоставка: k³ − k = 6m. Корак: разлика за k + 1 једнака је (k³ − k) + 3k(k + 1). Производ два узастопна броја k(k + 1) је паран, па је 3k(k + 1) дељиво са 6. И 6m је дељиво са 6, па је и збир дељив са 6."},
+{topic:"Дељивост",q:"Докажи да је 6ⁿ − 1 дељиво са 5 за свако n ≥ 1.",base:"За n = 1: 6 − 1 = 5.",hyp:"Претпоставимо да је 6ᵏ − 1 = 5m.",step:"6ᵏ⁺¹ − 1 = 6(6ᵏ − 1) + 5 = 30m + 5 = 5(6m + 1).",sol:"База: за n = 1 добијамо 6 − 1 = 5. Претпоставка: 6ᵏ − 1 = 5m. Корак: 6ᵏ⁺¹ − 1 = 6·6ᵏ − 1 = 6(6ᵏ − 1) + 5 = 30m + 5 = 5(6m + 1), па је израз дељив са 5."}
+],
+test1:[
+{topic:"Збир",q:"Докажи да је 1 + 2 + … + n = n(n + 1) / 2.",base:"1 = 1·2 / 2.",hyp:"1 + 2 + … + k = k(k + 1) / 2.",step:"k(k + 1) / 2 + (k + 1) = (k + 1)(k + 2) / 2.",sol:"База: за n = 1 обе стране су 1. Претпоставка: збир до k је k(k + 1) / 2. Корак: додавањем k + 1 добијамо k(k + 1) / 2 + (k + 1) = (k + 1)(k + 2) / 2. Тиме је доказана формула за k + 1."},
+{topic:"Збир",q:"Докажи да је 1 + 3 + … + (2n − 1) = n².",base:"1 = 1².",hyp:"1 + 3 + … + (2k − 1) = k².",step:"k² + 2k + 1 = (k + 1)².",sol:"База: 1 = 1². Претпоставка: збир првих k непарних бројева је k². Корак: додајемо следећи непаран број 2k + 1 и добијамо k² + 2k + 1 = (k + 1)²."},
+{topic:"Збир",q:"Докажи да је 1² + 2² + … + n² = n(n + 1)(2n + 1) / 6.",base:"1 = 1·2·3 / 6.",hyp:"1² + … + k² = k(k + 1)(2k + 1) / 6.",step:"k(k + 1)(2k + 1) / 6 + (k + 1)² = (k + 1)(k + 2)(2k + 3) / 6.",sol:"База: за n = 1 обе стране су 1. Претпоставка: важи формула за k. Додавањем (k + 1)² и сређивањем добија се (k + 1)(k + 2)(2k + 3) / 6, што је формула са n = k + 1."},
+{topic:"Дељивост",q:"Докажи да је 4ⁿ − 1 дељиво са 3 за свако n ≥ 1.",base:"4 − 1 = 3.",hyp:"4ᵏ − 1 = 3m.",step:"4ᵏ⁺¹ − 1 = 4(4ᵏ − 1) + 3 = 12m + 3 = 3(4m + 1).",sol:"База: 4 − 1 = 3. Претпоставка: 4ᵏ − 1 = 3m. Корак: 4ᵏ⁺¹ − 1 = 4(4ᵏ − 1) + 3 = 12m + 3 = 3(4m + 1), па је израз дељив са 3."},
+{topic:"Дељивост",q:"Докажи да је n³ + 2n дељиво са 3 за свако n ≥ 1.",base:"За n = 1: 1 + 2 = 3.",hyp:"Претпоставимо да је k³ + 2k = 3m.",step:"(k + 1)³ + 2(k + 1) = (k³ + 2k) + 3(k² + k + 1).",sol:"База: за n = 1 добијамо 3. Претпоставка: k³ + 2k = 3m. Корак: развијањем добијамо (k + 1)³ + 2(k + 1) = k³ + 2k + 3k² + 3k + 3 = 3m + 3(k² + k + 1), што је дељиво са 3."}
+],
+test2:[
+{topic:"Збир",q:"Докажи да је 2 + 4 + … + 2n = n(n + 1).",base:"2 = 1·2.",hyp:"2 + 4 + … + 2k = k(k + 1).",step:"k(k + 1) + 2(k + 1) = (k + 1)(k + 2).",sol:"База: за n = 1 добијамо 2 = 2. Претпоставка: збир првих k парних бројева је k(k + 1). За k + 1 додајемо 2(k + 1): k(k + 1) + 2(k + 1) = (k + 1)(k + 2)."},
+{topic:"Збир",q:"Докажи да је 1 + 2 + 4 + … + 2ⁿ⁻¹ = 2ⁿ − 1.",base:"1 = 2¹ − 1.",hyp:"1 + 2 + … + 2ᵏ⁻¹ = 2ᵏ − 1.",step:"2ᵏ − 1 + 2ᵏ = 2ᵏ⁺¹ − 1.",sol:"База: 1 = 2 − 1. Претпоставка: збир до 2ᵏ⁻¹ је 2ᵏ − 1. Додавањем 2ᵏ добијамо 2ᵏ − 1 + 2ᵏ = 2ᵏ⁺¹ − 1."},
+{topic:"Збир",q:"Докажи да је 1³ + 2³ + … + n³ = [n(n + 1) / 2]².",base:"1 = [1·2 / 2]².",hyp:"1³ + … + k³ = [k(k + 1) / 2]².",step:"[k(k + 1) / 2]² + (k + 1)³ = [(k + 1)(k + 2) / 2]².",sol:"База: обе стране су 1. Претпоставка: збир кубова до k једнак је [k(k + 1) / 2]². Додајемо (k + 1)³ и факторишемо: (k + 1)²[k² / 4 + k + 1] = (k + 1)²(k + 2)² / 4 = [(k + 1)(k + 2) / 2]²."},
+{topic:"Дељивост",q:"Докажи да је 8ⁿ − 1 дељиво са 7 за свако n ≥ 1.",base:"8 − 1 = 7.",hyp:"8ᵏ − 1 = 7m.",step:"8ᵏ⁺¹ − 1 = 8(8ᵏ − 1) + 7 = 56m + 7 = 7(8m + 1).",sol:"База: 8 − 1 = 7. Претпоставка: 8ᵏ − 1 = 7m. Корак: 8ᵏ⁺¹ − 1 = 8(8ᵏ − 1) + 7 = 56m + 7 = 7(8m + 1), па је дељиво са 7."},
+{topic:"Дељивост",q:"Докажи да је n(n + 1)(n + 2) дељиво са 6 за свако n ≥ 1.",base:"За n = 1: 1·2·3 = 6.",hyp:"Претпоставимо да је k(k + 1)(k + 2) = 6m.",step:"(k + 1)(k + 2)(k + 3) − k(k + 1)(k + 2) = 3(k + 1)(k + 2).",sol:"База: производ 1·2·3 = 6. Претпоставка: k(k + 1)(k + 2) је дељиво са 6. За корак, нови производ је (k + 1)(k + 2)(k + 3). Разлика новог и претходног производа је 3(k + 1)(k + 2). Пошто су k + 1 и k + 2 узастопни бројеви, њихов производ је паран, па је разлика дељива са 6. Зато је и нови производ дељив са 6."}
+]};
+function norm(s){return s.toLowerCase().replaceAll(" ","").replaceAll("·","").replaceAll("×","").replaceAll("−","-").replaceAll("²","^2").replaceAll("³","^3").replaceAll("ⁿ","^n").replaceAll("ᵏ","^k").replaceAll("⁺","^+").replaceAll("⁻","^-").replaceAll("=", "=").replace(/[.,;]/g,"");}
+function variants(s){let n=norm(s);return [n,n.replaceAll("/","÷"),n.replaceAll("÷","/")];}
+function accepted(user,expected){let u=norm(user);if(!u)return false;let e=variants(expected);return e.some(x=>u===x)||u.includes(e[0])||e[0].includes(u)&&u.length>5;}
+function makeTask(t,i,mode){let id=mode+"-"+i;let div=document.createElement("article");div.className="task";div.innerHTML=`<div class="topic">${t.topic}</div><h3>Задатак ${i+1}</h3><div class="problem"><b>Докажи:</b> <span class="math">${t.q}</span></div>
+<div class="field"><label for="${id}-b">1. База индукције</label><input id="${id}-b" autocomplete="off" placeholder="Унеси проверу за почетну вредност"><button data-check="b">Потврди базу</button><div class="feedback" id="${id}-fb"></div></div>
+<div class="field"><label for="${id}-h">2. Индукцијска претпоставка</label><input id="${id}-h" autocomplete="off" disabled placeholder="Прво потврди базу"><button data-check="h" disabled>Потврди претпоставку</button><div class="feedback" id="${id}-fh"></div></div>
+<div class="field"><label for="${id}-s">3. Индукцијски корак</label><input id="${id}-s" autocomplete="off" disabled placeholder="Прво потврди претпоставку"><button data-check="s" disabled>Потврди корак</button><div class="feedback" id="${id}-fs"></div></div>
+<div><button class="solution-btn" disabled>Прикажи решење</button></div><div class="solution">${t.sol}</div>`;
+let checked={b:false,h:false,s:false};let points=0;
+const specs={b:t.base,h:t.hyp,s:t.step};
+const labels={b:"База",h:"Претпоставка",s:"Корак"};
+div.querySelectorAll("[data-check]").forEach(btn=>btn.addEventListener("click",()=>{
+let key=btn.dataset.check,input=div.querySelector("#"+id+"-"+key),fb=div.querySelector("#"+id+"-f"+(key==="b"?"b":key==="h"?"h":"s"));
+let ok=accepted(input.value,specs[key]);
+if(ok){checked[key]=true;fb.textContent="Тачно!";fb.className="feedback good";btn.disabled=true;input.disabled=true;
+if(key==="b"){div.querySelector("#"+id+"-h").disabled=false;div.querySelector('[data-check="h"]').disabled=false;div.querySelector("#"+id+"-h").placeholder="Унеси индукцијску претпоставку";}
+if(key==="h"){div.querySelector("#"+id+"-s").disabled=false;div.querySelector('[data-check="s"]').disabled=false;div.querySelector("#"+id+"-s").placeholder="Унеси израз за k + 1";}
+if(key==="s"){div.querySelector(".solution-btn").disabled=false;div.querySelector(".solution-btn").onclick=()=>div.querySelector(".solution").style.display="block";}
+}else{fb.textContent="Није препознат очекивани одговор. Покушај поново или провери запис и знакове.";fb.className="feedback bad";}
+if(mode!=="practice")updateSummary(mode);
+}));
+return div;
+}
+const results={test1:[],test2:[]};
+function render(list,target,mode){let el=document.getElementById(target);list.forEach((t,i)=>{let task=makeTask(t,i,mode);el.appendChild(task);if(mode!=="practice")results[mode].push(task);});}
+render(tasks.practice,"practiceTasks","practice");render(tasks.test1,"test1Tasks","test1");render(tasks.test2,"test2Tasks","test2");
+function updateSummary(mode){let arr=results[mode],done=arr.filter(t=>t.querySelector(".solution-btn").disabled===false).length;let box=document.getElementById(mode+"Summary");box.style.display="block";box.innerHTML=`<h3>Напредак: ${done} од 5 задатака проверено</h3><div class="progress"><span style="width:${done*20}%"></span></div>${done===5?`<b>Тест је завршен.</b> Прегледај повратну информацију испод.`:"Настави са преосталим задацима. Сва три корака у задатку морају бити потврђена."}`;
+if(done===5){let sum=arr.reduce((a,t)=>a+(t.querySelector(".feedback.good")?Array.from(t.querySelectorAll(".feedback.good")).length:0),0);let all=arr.reduce((a,t)=>a+t.querySelectorAll(".feedback.good").length,0);let good=arr.filter(t=>t.querySelectorAll(".feedback.good").length===3).length;let zb=arr.filter(t=>t.querySelector(".topic").textContent==="Збир"&&t.querySelectorAll(".feedback.good").length===3).length;let de=arr.filter(t=>t.querySelector(".topic").textContent==="Дељивост"&&t.querySelectorAll(".feedback.good").length===3).length;
+let level=good===5?"Одлично савладано":good>=3?"Добро савладано":"Потребно је додатно увежбавање";
+let advice=(zb<2?"Посебно увежбај доказивање формула за збирове: издвајање последњег сабирка и сређивање израза. ":"")+(de<2?"Посебно увежбај доказе дељивости: представљање израза за k помоћу индукцијске претпоставке и издвајање траженог делиоца. ":"")+(good===5?"Одржавај сигурност у сва три корака индукције.":"Понови базу, јасно запиши индукцијску претпоставку и образложи прелаз са k на k + 1.");
+box.innerHTML+=`<p><b>Процена савладаности:</b> ${level} (${good}/5 задатака са сва три тачна корака).</p><p><b>Шта додатно увежбати:</b> ${advice}</p><p class="hint">Напомена: резултат се заснива на броју задатака у којима су сва три корака успешно потврђена.</p>`;}
+}
+document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));document.querySelectorAll(".panel").forEach(x=>x.classList.remove("active"));btn.classList.add("active");document.getElementById(btn.dataset.tab).classList.add("active");}));
+</script>
+</body></html>
